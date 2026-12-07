@@ -1,6 +1,658 @@
 {
-  "generatedAt": "2026-11-30T19:16:12.365Z",
+  "generatedAt": "2026-12-07T19:37:12.964Z",
   "builds": [
+    {
+      "id": "Owpj8xjoqS6MHQ3lTQdfjhOX1gA",
+      "code": "Owpj8xjoqS6MHQ3lTQdfjhOX1gA",
+      "name": "🚨A/D Solo SoO HM Detailed Guide With Commentary",
+      "primary": "Assassin",
+      "secondary": "Dervish",
+      "skills": [
+        "Shadow Form",
+        "Shroud of Distress",
+        "Dwarven Stability",
+        "Dash",
+        "Grenth's Aura",
+        "Crippling Victory",
+        "Reap Impurities",
+        "Critical Agility"
+      ],
+      "attributes": {
+        "Shadow Arts": 12,
+        "Critical Strikes": 8,
+        "Wind Prayers": 10
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=-Da-u3KrfPc",
+        "title": "🚨A/D Solo SoO HM Detailed Guide With Commentary",
+        "author": "CrasonTHC",
+        "postedAt": "2026-12-02",
+        "score": 40
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OAFTUGDPZKsIOS8xm8r+qQVMMAA",
+      "code": "OAFTUGDPZKsIOS8xm8r+qQVMMAA",
+      "name": "Guild Wars Advent Calendar 2026 - Day 1: Hammer Time! 🔨 #games #guildwars2  #guildwars  #mmorpg",
+      "primary": "Necromancer",
+      "secondary": "Warrior",
+      "skills": [
+        "Crude Swing",
+        "Yeti Smash",
+        "Renewing Smash",
+        "\"You Move Like a Dwarf!\"",
+        "Soul Taker",
+        "\"For Great Justice!\"",
+        "Drunken Master",
+        "Necrotic Traversal"
+      ],
+      "attributes": {
+        "Death Magic": 3,
+        "Soul Reaping": 12,
+        "Hammer Mastery": 12
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=IQXHpcD9DDA",
+        "title": "Guild Wars Advent Calendar 2026 - Day 1: Hammer Time! 🔨",
+        "author": "Lain",
+        "postedAt": "2026-12-01",
+        "score": 1324
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OgETcXMmXqwAGkxox51IXE54tEA",
+      "code": "OgETcXMmXqwAGkxox51IXE54tEA",
+      "name": "Guild Wars Advent Calendar 2026 - Day 2: Explosion in the Sky #guildwars #gaming #guildwars2",
+      "primary": "Ranger",
+      "secondary": "Warrior",
+      "skills": [
+        "Flourish",
+        "Triple Shot",
+        "Dual Shot",
+        "Focused Shot",
+        "Ignite Arrows",
+        "Ebon Battle Standard of Honor",
+        "Serpent's Quickness",
+        "Asuran Scan"
+      ],
+      "attributes": {
+        "Expertise": 11,
+        "Wilderness Survival": 8,
+        "Marksmanship": 11
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=S8_s29LNrF0",
+        "title": "Guild Wars Advent Calendar 2026 - Day 2: Explosion in the Sky #guildwars #gaming #guildwars2",
+        "author": "Lain",
+        "postedAt": "2026-12-02",
+        "score": 4076
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OQNEArwj0mcC5w0rBm+O4PSE",
+      "code": "OQNEArwj0mcC5w0rBm+O4PSE",
+      "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026… — Energy Surge (5)",
+      "primary": "Mesmer",
+      "secondary": "Monk",
+      "skills": [
+        "Energy Surge",
+        "Cry of Frustration",
+        "Mistrust",
+        "Empathy",
+        "Unnatural Signet",
+        "Signet of Weariness",
+        "Vigorous Spirit",
+        "Healing Seed"
+      ],
+      "attributes": {
+        "Fast Casting": 11,
+        "Domination Magic": 12,
+        "Inspiration Magic": 2,
+        "Healing Prayers": 6
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OQREAYwjUK9CgAuCQCknhGUFcUB",
+      "code": "OQREAYwjUK9CgAuCQCknhGUFcUB",
+      "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026… — Ineptitude (2)",
+      "primary": "Mesmer",
+      "secondary": "Necromancer",
+      "skills": [
+        "Ineptitude",
+        "Wandering Eye",
+        "Clumsiness",
+        "Arcane Conundrum",
+        "Signet of Clumsiness",
+        "Death Nova",
+        "Animate Bone Minions",
+        "Animate Shambling Horror"
+      ],
+      "attributes": {
+        "Fast Casting": 8,
+        "Illusion Magic": 12,
+        "Inspiration Magic": 2,
+        "Death Magic": 10
+      },
+      "campaigns": [
+        "Prophecies",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OQNDAqwOO0gcw0zFgTNdLk5B",
+      "code": "OQNDAqwOO0gcw0zFgTNdLk5B",
+      "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026… — Panic (3)",
+      "primary": "Mesmer",
+      "secondary": "Monk",
+      "skills": [
+        "Panic",
+        "Cry of Frustration",
+        "Mistrust",
+        "Guilt",
+        "Spiritual Pain",
+        "Unnatural Signet",
+        "Judge's Insight",
+        "Strength of Honor"
+      ],
+      "attributes": {
+        "Fast Casting": 10,
+        "Domination Magic": 12,
+        "Smiting Prayers": 8
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OAhkQkG5xEyzdYoVVHmRTp5kbcC",
+      "code": "OAhkQkG5xEyzdYoVVHmRTp5kbcC",
+      "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version) — Blood is Power",
+      "primary": "Necromancer",
+      "secondary": "Ritualist",
+      "skills": [
+        "Blood is Power",
+        "Blood Bond",
+        "Signet of Lost Souls",
+        "Protective Was Kaolai",
+        "Soothing Memories",
+        "Mend Body and Soul",
+        "Spirit Light",
+        "Life"
+      ],
+      "attributes": {
+        "Blood Magic": 9,
+        "Soul Reaping": 9,
+        "Curses": 3,
+        "Restoration Magic": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OQhDAswzInQOM9DhpXEZwFD",
+      "code": "OQhDAswzInQOM9DhpXEZwFD",
+      "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version) — Energy Surge (2)",
+      "primary": "Mesmer",
+      "secondary": "Ritualist",
+      "skills": [
+        "Energy Surge",
+        "Cry of Frustration",
+        "Mistrust",
+        "Shatter Hex",
+        "Unnatural Signet",
+        "Shatter Enchantment",
+        "Power Drain",
+        "Flesh of My Flesh"
+      ],
+      "attributes": {
+        "Fast Casting": 12,
+        "Domination Magic": 12,
+        "Inspiration Magic": 3
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OQljAsCspNngYQOYIUEMdKgaMA",
+      "code": "OQljAsCspNngYQOYIUEMdKgaMA",
+      "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version) — Energy Surge (3)",
+      "primary": "Mesmer",
+      "secondary": "Paragon",
+      "skills": [
+        "Energy Surge",
+        "Mind Wrack",
+        "Cry of Frustration",
+        "Shatter Hex",
+        "Shatter Enchantment",
+        "Unnatural Signet",
+        "Hex Breaker",
+        "\"Stand Your Ground!\""
+      ],
+      "attributes": {
+        "Fast Casting": 11,
+        "Domination Magic": 12,
+        "Command": 6
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OwFj0xfzITk1OMMMHMvlxgEQ6PA",
+      "code": "OwFj0xfzITk1OMMMHMvlxgEQ6PA",
+      "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version) — Shadow Theft",
+      "primary": "Assassin",
+      "secondary": "Warrior",
+      "skills": [
+        "Shadow Theft",
+        "Jagged Strike",
+        "Fox Fangs",
+        "Death Blossom",
+        "Asuran Scan",
+        "\"Save Yourselves!\"",
+        "Way of Perfection",
+        "Critical Eye"
+      ],
+      "attributes": {
+        "Dagger Mastery": 12,
+        "Shadow Arts": 3,
+        "Critical Strikes": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OACjAyiIpOYTr3jLcCNtmXMMGA",
+      "code": "OACjAyiIpOYTr3jLcCNtmXMMGA",
+      "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version) — Soul Twisting",
+      "primary": "Ritualist",
+      "secondary": null,
+      "skills": [
+        "Soul Twisting",
+        "Shelter",
+        "Union",
+        "Displacement",
+        "Armor of Unfeeling",
+        "Signet of Creation",
+        "Flesh of My Flesh",
+        "Splinter Weapon"
+      ],
+      "attributes": {
+        "Communing": 12,
+        "Channeling Magic": 8,
+        "Spawning Power": 10
+      },
+      "campaigns": [
+        "Factions"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "name": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "size": 8,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y1JvxkK9srk",
+        "title": "GW1 | 5-Mesmer Interrupt HM Hero Comp (Melee Player version)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-04",
+        "context": "📋Team Build Template Codes Melee Assassin Surger1 Surger2 Surger3 Inep/minion bomb Panic Melee Buff Bip Melee Heal ST Splinter or Paragon flex",
+        "score": 595
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OgcTc5+8Z6ASnhCC3BB6uU4gmEA",
+      "code": "OgcTc5+8Z6ASnhCC3BB6uU4gmEA",
+      "name": "GW1 | Solo Tunnels of the Forsaken HM 7:43 (R/A, No Rocks)",
+      "primary": "Ranger",
+      "secondary": "Assassin",
+      "skills": [
+        "Shroud of Distress",
+        "Shadow Form",
+        "Dark Prison",
+        "Death's Charge",
+        "Heart of Shadow",
+        "Dwarven Stability",
+        "Whirling Defense",
+        "\"I Am Unstoppable!\""
+      ],
+      "attributes": {
+        "Expertise": 12,
+        "Dagger Mastery": 3,
+        "Shadow Arts": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=U5Nf6fuYkV0",
+        "title": "GW1 | Solo Tunnels of the Forsaken HM 7:43 (R/A, No Rocks)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-06",
+        "score": 263
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OgkjYxXjJPQHgLAgHvjBAAAAAA",
+      "code": "OgkjYxXjJPQHgLAgHvjBAAAAAA",
+      "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins — \"Incoming!\"",
+      "primary": "Ranger",
+      "secondary": "Paragon",
+      "skills": [
+        "Edge of Extinction",
+        "Toxicity",
+        null,
+        "\"Incoming!\"",
+        "\"Fall Back!\"",
+        null,
+        null,
+        null
+      ],
+      "attributes": {
+        "Beast Mastery": 12,
+        "Expertise": 3,
+        "Command": 12
+      },
+      "campaigns": [
+        "Prophecies",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=n_1wB6XeSug",
+        "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
+        "size": 4,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=n_1wB6XeSug",
+        "title": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
+        "author": "Péter Kádár",
+        "postedAt": "2026-12-06",
+        "context": "-build player ranger hero1 ranger hero2",
+        "score": 6044
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OwUTE0HDRSEwDqhgUUu0tUeAgAA",
+      "code": "OwUTE0HDRSEwDqhgUUu0tUeAgAA",
+      "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins — Mark of Protection",
+      "primary": "Monk",
+      "secondary": "Mesmer",
+      "skills": [
+        "Sympathetic Visage",
+        "Ancestor's Visage",
+        "Mark of Protection",
+        "Light of Deldrimor",
+        "Pain Inverter",
+        "Radiation Field",
+        "Balthazar's Spirit",
+        "Blessed Aura"
+      ],
+      "attributes": {
+        "Illusion Magic": 10,
+        "Protection Prayers": 12,
+        "Divine Favor": 8
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=n_1wB6XeSug",
+        "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
+        "size": 4,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=n_1wB6XeSug",
+        "title": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
+        "author": "Péter Kádár",
+        "postedAt": "2026-12-06",
+        "context": "-build player ranger hero1 ranger hero2",
+        "score": 6044
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OAVDIap2S1M3U2k2gKgmOVVfBA",
+      "code": "OAVDIap2S1M3U2k2gKgmOVVfBA",
+      "name": "Top DPS as a Necromancer?! This Build Is INSANE! 💀 — Icy Veins",
+      "primary": "Necromancer",
+      "secondary": "Mesmer",
+      "skills": [
+        "Icy Veins",
+        "Wastrel's Demise",
+        "\"You Move Like a Dwarf!\"",
+        "Cry of Pain",
+        "Putrid Bile",
+        "Unnatural Signet",
+        "Signet of Lost Souls",
+        "Putrid Explosion"
+      ],
+      "attributes": {
+        "Domination Magic": 10,
+        "Death Magic": 10,
+        "Soul Reaping": 11
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=AjrC7qv9tFI",
+        "name": "Top DPS as a Necromancer?! This Build Is INSANE! 💀 #guildwars #gaming #games",
+        "size": 2,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=AjrC7qv9tFI",
+        "title": "Top DPS as a Necromancer?! This Build Is INSANE! 💀 #guildwars #gaming #games",
+        "author": "Lain",
+        "postedAt": "2026-12-07",
+        "score": 283
+      },
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "OAZCUsxUNDOoN5NoCYV1XwWI",
+      "code": "OAZCUsxUNDOoN5NoCYV1XwWI",
+      "name": "Top DPS as a Necromancer?! This Build Is INSANE! 💀 — Icy Veins (2)",
+      "primary": "Necromancer",
+      "secondary": "Elementalist",
+      "skills": [
+        "Icy Veins",
+        "Intensity",
+        "\"You Move Like a Dwarf!\"",
+        "Necrosis",
+        "Putrid Bile",
+        "Signet of Lost Souls",
+        "Putrid Explosion",
+        "Masochism"
+      ],
+      "attributes": {
+        "Death Magic": 12,
+        "Soul Reaping": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=AjrC7qv9tFI",
+        "name": "Top DPS as a Necromancer?! This Build Is INSANE! 💀 #guildwars #gaming #games",
+        "size": 2,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=AjrC7qv9tFI",
+        "title": "Top DPS as a Necromancer?! This Build Is INSANE! 💀 #guildwars #gaming #games",
+        "author": "Lain",
+        "postedAt": "2026-12-07",
+        "score": 283
+      },
+      "firstSeen": "2026-12-07"
+    },
     {
       "id": "OgATYxrm5xV2KVNUNcDs5zQbAA",
       "code": "OgATYxrm5xV2KVNUNcDs5zQbAA",
@@ -38,7 +690,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -78,7 +730,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -119,7 +771,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -160,7 +812,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -200,7 +852,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -240,7 +892,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -281,7 +933,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -322,7 +974,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -364,7 +1016,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-11-30",
         "context": "Builds Assassin Ritualist Warrior Axe Warrior Sword Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 114
+        "score": 1200
       },
       "firstSeen": "2026-11-30"
     },
@@ -397,7 +1049,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -407,7 +1059,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -441,7 +1093,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -451,7 +1103,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -483,7 +1135,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -493,7 +1145,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -526,7 +1178,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -536,7 +1188,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -568,7 +1220,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -578,7 +1230,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -610,7 +1262,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -619,8 +1271,8 @@
         "title": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
-        "context": "🔄 Optional Flex Bars (Swap for MM Sub-Heal or a Panic Mesmer Instead 1 Surge) • SF Ele (SR +5 / 20-20) • Surger 4 • Panic Hero",
-        "score": 450
+        "context": "🔄 Optional Flex Bars (Swap for MM Sub-Heal or a Panic Mesmer Instead 1 Surge) • SF Ele (SR +5 / 20-20) • Surger 4",
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -654,7 +1306,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -664,7 +1316,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -697,7 +1349,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -707,7 +1359,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -741,7 +1393,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -750,8 +1402,8 @@
         "title": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
-        "context": "🔄 Optional Flex Bars (Swap for MM Sub-Heal or a Panic Mesmer Instead 1 Surge) • SF Ele (SR +5 / 20-20) • Surger 4 • Panic Hero",
-        "score": 450
+        "context": "If you are playing a non-Mesmer class • Panic Hero Caster • Panic Melee buff",
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -783,7 +1435,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -792,8 +1444,8 @@
         "title": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
-        "context": "🔄 Optional Flex Bars (Swap for MM Sub-Heal or a Panic Mesmer Instead 1 Surge) • SF Ele (SR +5 / 20-20) • Surger 4 • Panic Hero",
-        "score": 450
+        "context": "🔄 Optional Flex Bars (Swap for MM Sub-Heal or a Panic Mesmer Instead 1 Surge) • SF Ele (SR +5 / 20-20) • Surger 4",
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -825,7 +1477,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=Vl06JyhYg1s",
         "name": "GW1 | 5-Mesmer Interrupt Hero Comp (Hard Mode Showcase & Builds) [2026]",
-        "size": 11,
+        "size": 14,
         "kind": "team"
       },
       "source": {
@@ -835,7 +1487,7 @@
         "author": "MeteorJack",
         "postedAt": "2026-11-29",
         "context": "📋 Team Build Template Codes Panic Surger1 Surger2 Surger3 Inep/minion bomb MM semi heal Bip heal ST",
-        "score": 450
+        "score": 2043
       },
       "firstSeen": "2026-11-30"
     },
@@ -905,19 +1557,13 @@
         "Factions",
         "Eye of the North"
       ],
-      "team": {
-        "id": "https://www.youtube.com/watch?v=Izocb2BgE2o",
-        "name": "Builds Explained - Mesmer/Assassin AP Spiker [Guild Wars]",
-        "size": 2,
-        "kind": "set"
-      },
       "source": {
         "kind": "youtube",
         "url": "https://www.youtube.com/watch?v=Izocb2BgE2o",
         "title": "Builds Explained - Mesmer/Assassin AP Spiker [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-11-22",
-        "score": 8706
+        "score": 9728
       },
       "firstSeen": "2026-11-23"
     },
@@ -989,7 +1635,7 @@
         "title": "Builds Explained - Dervish/Necro Pious Renewal [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-11-15",
-        "score": 9957
+        "score": 10546
       },
       "firstSeen": "2026-11-16"
     },
@@ -1026,7 +1672,7 @@
         "title": "Double Dragon Mesmer the Tengar Nightbringer Special",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-11-15",
-        "score": 1859
+        "score": 1909
       },
       "firstSeen": "2026-11-16"
     },
@@ -1062,7 +1708,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-16",
         "context": "Build Template - Shattering Assault",
-        "score": 577
+        "score": 594
       },
       "firstSeen": "2026-11-16"
     },
@@ -1105,7 +1751,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
         "context": "Broadhead Caster Shutdown",
-        "score": 4408
+        "score": 4792
       },
       "firstSeen": "2026-11-16"
     },
@@ -1147,7 +1793,7 @@
         "title": "Guild Wars Reforged - The Ultimate Minion Master For Hard Mode? (Order Of Undeath/Raisu Palace)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
-        "score": 4408
+        "score": 4792
       },
       "firstSeen": "2026-11-16"
     },
@@ -1190,7 +1836,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
         "context": "Light Of Deliverance Healer/Prot (I am not sure why Dunkoro was set up this way)",
-        "score": 4408
+        "score": 4792
       },
       "firstSeen": "2026-11-16"
     },
@@ -1233,7 +1879,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
         "context": "Build Templates Order Of Undearth MM",
-        "score": 4408
+        "score": 4792
       },
       "firstSeen": "2026-11-16"
     },
@@ -1275,7 +1921,7 @@
         "title": "Guild Wars Reforged - The Ultimate Minion Master For Hard Mode? (Order Of Undeath/Raisu Palace)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
-        "score": 4408
+        "score": 4792
       },
       "firstSeen": "2026-11-16"
     },
@@ -2214,7 +2860,7 @@
         "title": "Builds Explained - Monk/Paragon Zealot's Fire Shout Spammer [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-11-01",
-        "score": 14006
+        "score": 14328
       },
       "firstSeen": "2026-11-02"
     },
@@ -2497,7 +3143,7 @@
         "title": "Guild Wars Reforged - Hero Guide: Olias (Spoil Victor)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-27",
-        "score": 1401
+        "score": 1441
       },
       "firstSeen": "2026-11-02"
     },
@@ -2539,7 +3185,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
         "context": "************************************************************************************************ Template Codes Double Dragon Nuker",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-11-02"
     },
@@ -2580,7 +3226,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
         "context": "Healers Boon Monk *************************************************************************************************",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-11-02"
     },
@@ -2620,7 +3266,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-11-02"
     },
@@ -2661,7 +3307,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-11-02"
     },
@@ -2768,7 +3414,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-21",
         "context": "Heres a video featuring Dajkah Inlet on my Rit (this is where you get the armour from) https://www.youtube.com/watch?v=igokDfshqxw Build Template Code",
-        "score": 1080
+        "score": 1118
       },
       "firstSeen": "2026-10-26"
     },
@@ -2803,7 +3449,7 @@
         "title": "Guild Wars Reforged - Hero Guide: Devona (Dwarven Battle Stance)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-22",
-        "score": 964
+        "score": 1016
       },
       "firstSeen": "2026-10-26"
     },
@@ -2880,7 +3526,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -2921,7 +3567,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -2962,7 +3608,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3004,7 +3650,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3046,7 +3692,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3087,7 +3733,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3129,7 +3775,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3170,7 +3816,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3212,7 +3858,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3253,7 +3899,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-11-29",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 3800
+        "score": 5028
       },
       "firstSeen": "2026-10-26"
     },
@@ -3451,7 +4097,7 @@
         "title": "Shove Assassin Dominates PvP",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-10-18",
-        "score": 4840
+        "score": 4868
       },
       "firstSeen": "2026-10-19"
     },
@@ -3524,7 +4170,7 @@
         "title": "Vanquish Tyria: Reed Bog (Hundred Blades)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-16",
-        "score": 387
+        "score": 388
       },
       "firstSeen": "2026-10-19"
     },
@@ -3990,7 +4636,7 @@
         "title": "Guild Wars Reforged - Build - SoS Ritualist",
         "author": "Sabre Wolf",
         "postedAt": "2026-10-08",
-        "score": 1281
+        "score": 1360
       },
       "firstSeen": "2026-10-12"
     },
@@ -4962,7 +5608,7 @@
         "title": "Guild Wars Reforged - Build - Wounding Strike Dervish",
         "author": "Sabre Wolf",
         "postedAt": "2026-10-01",
-        "score": 1038
+        "score": 1060
       },
       "firstSeen": "2026-10-05"
     },
@@ -5374,7 +6020,7 @@
         "title": "Builds Explained - Ele/Mes Over The Limit EVAS Spammer [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-09-21",
-        "score": 17894
+        "score": 18234
       },
       "firstSeen": "2026-09-28"
     },
@@ -5410,7 +6056,7 @@
         "title": "Builds Explained - Ritualist/Assassin Spirit's Strength Dagger Spammer [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-09-27",
-        "score": 15973
+        "score": 16183
       },
       "firstSeen": "2026-09-28"
     },
@@ -5810,7 +6456,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9431
+        "score": 9614
       },
       "firstSeen": "2026-09-18"
     },
@@ -5852,7 +6498,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9431
+        "score": 9614
       },
       "firstSeen": "2026-09-18"
     },
@@ -5893,7 +6539,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9431
+        "score": 9614
       },
       "firstSeen": "2026-09-18"
     },
@@ -5937,7 +6583,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9431
+        "score": 9614
       },
       "firstSeen": "2026-09-18"
     },
@@ -5982,7 +6628,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9431
+        "score": 9614
       },
       "firstSeen": "2026-09-18"
     },
@@ -6402,7 +7048,7 @@
         "title": "A Chance Encounter Farm",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-05-10",
-        "score": 2856
+        "score": 2876
       },
       "firstSeen": "2026-09-18"
     },
@@ -6872,7 +7518,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
         "context": "ranger hero paragon hero warrior hero",
-        "score": 14117
+        "score": 14707
       },
       "firstSeen": "2026-09-18"
     },
@@ -6913,7 +7559,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
         "context": "ranger hero paragon hero warrior hero",
-        "score": 14117
+        "score": 14707
       },
       "firstSeen": "2026-09-18"
     },
@@ -6955,7 +7601,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -6997,7 +7643,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7039,7 +7685,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7082,7 +7728,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7125,7 +7771,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7167,7 +7813,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7209,7 +7855,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7251,7 +7897,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7293,7 +7939,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7335,7 +7981,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7377,7 +8023,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 11418
+        "score": 11715
       },
       "firstSeen": "2026-09-18"
     },
@@ -7621,7 +8267,7 @@
         "title": "Backbreaker Warrior Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-05-31",
-        "score": 1015
+        "score": 1025
       },
       "firstSeen": "2026-09-18"
     },
@@ -7662,7 +8308,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-11",
         "context": "Hold shift + click on the hero skills you want to disable. ranger hero1 ranger hero2 ranger hero3 necro hero paragon hero",
-        "score": 7481
+        "score": 7570
       },
       "firstSeen": "2026-09-18"
     },
@@ -7703,7 +8349,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -7744,7 +8390,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -7785,7 +8431,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -7826,7 +8472,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -7867,7 +8513,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -7908,7 +8554,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -7949,7 +8595,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -7990,7 +8636,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -8031,7 +8677,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -8072,7 +8718,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13528
+        "score": 13760
       },
       "firstSeen": "2026-09-18"
     },
@@ -8152,7 +8798,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-07",
         "context": "-Builds brawling headbutt yeti smash",
-        "score": 6661
+        "score": 6747
       },
       "firstSeen": "2026-09-18"
     },
@@ -8196,7 +8842,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-07",
         "context": "-Builds brawling headbutt yeti smash",
-        "score": 6661
+        "score": 6747
       },
       "firstSeen": "2026-09-18"
     },
@@ -8232,7 +8878,7 @@
         "title": "Builds Explained - Dervish/Assassin Ebon Dust Aura [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-07-03",
-        "score": 11377
+        "score": 11644
       },
       "firstSeen": "2026-09-18"
     },
@@ -8267,7 +8913,7 @@
         "title": "Builds Explained - Necro/Any Order Of Undeath [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-06-28",
-        "score": 18196
+        "score": 18593
       },
       "firstSeen": "2026-09-18"
     },
@@ -8311,7 +8957,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-25",
         "context": "-Builds paragon mesmer hero ritualist hero (for brutal weapon)",
-        "score": 15998
+        "score": 16279
       },
       "firstSeen": "2026-09-18"
     },
@@ -8353,7 +8999,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-25",
         "context": "-Builds paragon mesmer hero ritualist hero (for brutal weapon)",
-        "score": 15998
+        "score": 16279
       },
       "firstSeen": "2026-09-18"
     },
@@ -8393,7 +9039,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-25",
         "context": "-Builds paragon mesmer hero ritualist hero (for brutal weapon)",
-        "score": 15998
+        "score": 16279
       },
       "firstSeen": "2026-09-18"
     },
@@ -8563,7 +9209,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-27",
         "context": "-Builds default build fun build",
-        "score": 17191
+        "score": 17557
       },
       "firstSeen": "2026-09-18"
     },
@@ -8606,7 +9252,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-27",
         "context": "-Builds default build fun build",
-        "score": 17191
+        "score": 17557
       },
       "firstSeen": "2026-09-18"
     },
@@ -8994,7 +9640,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-16",
         "context": "-Builds dervish feather dervish jade brotherhood dervish nolani",
-        "score": 12199
+        "score": 12298
       },
       "firstSeen": "2026-09-18"
     },
@@ -9036,7 +9682,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-16",
         "context": "-Builds dervish feather dervish jade brotherhood dervish nolani",
-        "score": 12199
+        "score": 12298
       },
       "firstSeen": "2026-09-18"
     },
@@ -9078,7 +9724,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-16",
         "context": "-Builds dervish feather dervish jade brotherhood dervish nolani",
-        "score": 12199
+        "score": 12298
       },
       "firstSeen": "2026-09-18"
     },
@@ -9120,7 +9766,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-16",
         "context": "warrior feather warrior jade brotherhood warrior nolani",
-        "score": 12199
+        "score": 12298
       },
       "firstSeen": "2026-09-18"
     },
@@ -9161,7 +9807,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-16",
         "context": "warrior feather warrior jade brotherhood warrior nolani",
-        "score": 12199
+        "score": 12298
       },
       "firstSeen": "2026-09-18"
     },
@@ -9203,7 +9849,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-16",
         "context": "warrior feather warrior jade brotherhood warrior nolani",
-        "score": 12199
+        "score": 12298
       },
       "firstSeen": "2026-09-18"
     },
@@ -9307,7 +9953,7 @@
         "title": "Don't Sleep on Paragons in PvP",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-08-23",
-        "score": 5726
+        "score": 5759
       },
       "firstSeen": "2026-09-18"
     },
@@ -9412,7 +10058,7 @@
         "title": "Dying and Winning: The Life and Times of a Squishy Assassin",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-09-06",
-        "score": 2050
+        "score": 2051
       },
       "firstSeen": "2026-09-18"
     },
@@ -10534,7 +11180,7 @@
         "title": "Farming Chitin Fragments Guild Wars Reforged",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-26",
-        "score": 551
+        "score": 553
       },
       "firstSeen": "2026-09-18"
     },
@@ -10569,7 +11215,7 @@
         "title": "Farming Glittering Dust",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-12",
-        "score": 1671
+        "score": 1702
       },
       "firstSeen": "2026-09-18"
     },
@@ -10699,7 +11345,7 @@
         "author": "Olga Knows Best 🎮",
         "postedAt": "2026-01-24",
         "context": "Original Build Template—[] Video Build Template - []",
-        "score": 1119
+        "score": 1134
       },
       "firstSeen": "2026-09-18"
     },
@@ -10741,7 +11387,7 @@
         "author": "Olga Knows Best 🎮",
         "postedAt": "2026-01-24",
         "context": "Original Build Template—[] Video Build Template - []",
-        "score": 1119
+        "score": 1134
       },
       "firstSeen": "2026-09-18"
     },
@@ -10848,7 +11494,7 @@
         "author": "Sabre Wolf",
         "postedAt": "2026-09-14",
         "context": "Build Code (Me/Mo version shown)",
-        "score": 771
+        "score": 779
       },
       "firstSeen": "2026-09-18"
     },
@@ -10891,7 +11537,7 @@
         "author": "Sabre Wolf",
         "postedAt": "2026-09-10",
         "context": "Monk/Ele Healer's Boon Build Code Monk/Ele Unyielding Aura Build Code",
-        "score": 3310
+        "score": 3364
       },
       "firstSeen": "2026-09-18"
     },
@@ -10934,7 +11580,7 @@
         "author": "Sabre Wolf",
         "postedAt": "2026-09-10",
         "context": "Monk/Ele Healer's Boon Build Code Monk/Ele Unyielding Aura Build Code",
-        "score": 3310
+        "score": 3364
       },
       "firstSeen": "2026-09-18"
     },
@@ -11462,7 +12108,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-09-18"
     },
@@ -11545,7 +12191,7 @@
         "title": "Guild Wars Reforged - The Ultimate Minion Master For Hard Mode? (Order Of Undeath/Raisu Palace)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
-        "score": 4408
+        "score": 4792
       },
       "firstSeen": "2026-09-18"
     },
@@ -11669,7 +12315,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-09-18"
     },
@@ -11710,7 +12356,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-09-18"
     },
@@ -11876,7 +12522,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 757
+        "score": 880
       },
       "firstSeen": "2026-09-18"
     },
@@ -13758,7 +14404,7 @@
         "title": "Mesmer commits skill appropriation in Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-09-13",
-        "score": 1050
+        "score": 1061
       },
       "firstSeen": "2026-09-18"
     },
@@ -15588,7 +16234,7 @@
         "title": "Moebius Strike Assassin Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-08-16",
-        "score": 830
+        "score": 831
       },
       "firstSeen": "2026-09-18"
     },
@@ -16708,7 +17354,7 @@
         "title": "Monk Doa Torment Gemstone Farm [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-07-11",
-        "score": 7481
+        "score": 7570
       },
       "firstSeen": "2026-09-18"
     },
@@ -16966,7 +17612,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17009,7 +17655,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17051,7 +17697,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17095,7 +17741,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17138,7 +17784,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17180,7 +17826,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17224,7 +17870,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17267,7 +17913,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17312,7 +17958,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -17353,7 +17999,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12236
+        "score": 12470
       },
       "firstSeen": "2026-09-18"
     },
@@ -23030,7 +23676,7 @@
         "title": "Shield of Deflection Monk Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-05",
-        "score": 1046
+        "score": 1068
       },
       "firstSeen": "2026-09-18"
     },
@@ -23095,7 +23741,7 @@
         "title": "Signet of Suffering Necromancer Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-05-17",
-        "score": 1932
+        "score": 1950
       },
       "firstSeen": "2026-09-18"
     },
@@ -23130,7 +23776,7 @@
         "title": "Siphon Strength Assassin Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-04-26",
-        "score": 1361
+        "score": 1369
       },
       "firstSeen": "2026-09-18"
     },
@@ -23213,7 +23859,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -23255,7 +23901,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -23298,7 +23944,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -23342,7 +23988,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -23385,7 +24031,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -23426,7 +24072,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -23468,7 +24114,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -23510,7 +24156,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-05-15",
         "context": "-Builds player mes1 mes2 mes3 nec ritu ele monk",
-        "score": 17332
+        "score": 17585
       },
       "firstSeen": "2026-09-18"
     },
@@ -24894,7 +25540,7 @@
         "title": "Unsteady Ground Elementalist Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-19",
-        "score": 490
+        "score": 492
       },
       "firstSeen": "2026-09-18"
     },
@@ -24929,7 +25575,7 @@
         "title": "Vermin Farm (Scales + Shreader's Talons)",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-06-07",
-        "score": 2638
+        "score": 2648
       },
       "firstSeen": "2026-09-18"
     },
@@ -25296,7 +25942,7 @@
         "title": "War/Monk & Monk/War Solo Farm for Glacial Blades [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
-        "score": 14117
+        "score": 14707
       },
       "firstSeen": "2026-09-18"
     },
@@ -25338,7 +25984,7 @@
         "title": "War/Monk & Monk/War Solo Farm for Glacial Blades [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
-        "score": 14117
+        "score": 14707
       },
       "firstSeen": "2026-09-18"
     },
@@ -25373,7 +26019,7 @@
         "title": "Water Djinn Solo Farm for Gold Scythes & Dust [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-09-15",
-        "score": 14536
+        "score": 14953
       },
       "firstSeen": "2026-09-18"
     },
