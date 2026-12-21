@@ -1,6 +1,552 @@
 {
-  "generatedAt": "2026-12-15T01:47:28.125Z",
+  "generatedAt": "2026-12-21T15:26:20.688Z",
   "builds": [
+    {
+      "id": "OQcTE5J/nhpk3OLgFjCftr8XBA",
+      "code": "OQcTE5J/nhpk3OLgFjCftr8XBA",
+      "name": "Forceful Blow Warrior Fort Aspenwood",
+      "primary": "Warrior",
+      "secondary": "Assassin",
+      "skills": [
+        "Bull's Strike",
+        "Forceful Blow",
+        "Heavy Blow",
+        "Crushing Blow",
+        "Protector's Strike",
+        "Flail",
+        "Sprint",
+        "Lion's Comfort"
+      ],
+      "attributes": {
+        "Strength": 12,
+        "Hammer Mastery": 12,
+        "Shadow Arts": 3
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Nightfall"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=sYWl07D5wWE",
+        "title": "Forceful Blow Warrior Fort Aspenwood",
+        "author": "Guild Wars 1 in 2026",
+        "postedAt": "2026-12-20",
+        "score": 1015
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OwYS8YILz0KRR1TAB1ITLB",
+      "code": "OwYS8YILz0KRR1TAB1ITLB",
+      "name": "Guild Wars Reforged - Hero Guide: Tahlkora — Restore Condition",
+      "primary": "Monk",
+      "secondary": "Elementalist",
+      "skills": [
+        "Reversal of Fortune",
+        "Shielding Hands",
+        "Restore Condition",
+        "Protective Spirit",
+        "Aegis",
+        "Reverse Hex",
+        "Glyph of Lesser Energy",
+        "Remove Hex"
+      ],
+      "attributes": {
+        "Protection Prayers": 12,
+        "Divine Favor": 12
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=OuhZZDXbWBI",
+        "name": "Guild Wars Reforged - Hero Guide: Tahlkora",
+        "size": 2,
+        "kind": "team"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=OuhZZDXbWBI",
+        "title": "Guild Wars Reforged - Hero Guide: Tahlkora",
+        "author": "TheCaffeineSage",
+        "postedAt": "2026-12-15",
+        "score": 185
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OANDQ2pPT1DrE3V5BsB3lAEyDA",
+      "code": "OANDQ2pPT1DrE3V5BsB3lAEyDA",
+      "name": "Guild Wars Reforged : Luxon Assassin Farm - Necromancer",
+      "primary": "Necromancer",
+      "secondary": "Monk",
+      "skills": [
+        "Protective Spirit",
+        "Shielding Hands",
+        "Shield of Absorption",
+        "Spiteful Spirit",
+        "Suffering",
+        "Dwarven Stability",
+        "Blessed Aura",
+        "Balthazar's Spirit"
+      ],
+      "attributes": {
+        "Blood Magic": 6,
+        "Curses": 10,
+        "Protection Prayers": 12
+      },
+      "campaigns": [
+        "Prophecies",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=k_yPuVdIOmw",
+        "title": "Guild Wars Reforged : Luxon Assassin Farm - Necromancer",
+        "author": "JinxuploadsGW",
+        "postedAt": "2026-12-19",
+        "context": "Melandru's Accord. Necromancer Farm. Luxon Assassins for Runes. Build Template",
+        "score": 23
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OQFVAmAOE6W3IATwt+FwfoGCAA",
+      "code": "OQFVAmAOE6W3IATwt+FwfoGCAA",
+      "name": "Guild Wars Reforged: Mesmer Warrior Loco-Tuesday",
+      "primary": "Mesmer",
+      "secondary": "Warrior",
+      "skills": [
+        "Healing Signet",
+        "Fragility",
+        "\"Fear Me!\"",
+        "Sever Artery",
+        "Gash",
+        "Conjure Phantasm",
+        "Migraine",
+        "Resurrection Signet"
+      ],
+      "attributes": {
+        "Fast Casting": 3,
+        "Illusion Magic": 8,
+        "Inspiration Magic": 2,
+        "Swordsmanship": 11,
+        "Tactics": 11
+      },
+      "campaigns": [
+        "Prophecies"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=BvnihMde7t4",
+        "title": "Guild Wars Reforged: Mesmer Warrior Loco-Tuesday",
+        "author": "Event Horizon",
+        "postedAt": "2026-12-16",
+        "score": 266
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OAWjAOiMJTLbLBEbeTYOcTDgVOA",
+      "code": "OAWjAOiMJTLbLBEbeTYOcTDgVOA",
+      "name": "GW1 | Ritualist DWG Build — Tired of SoS? — Destructive Was Glaive",
+      "primary": "Ritualist",
+      "secondary": "Mesmer",
+      "skills": [
+        "Renewing Memories",
+        "Arcane Echo",
+        "Destructive Was Glaive",
+        "Ancestors' Rage",
+        "Destruction",
+        "Ghostly Haste",
+        "Summon Spirits",
+        "Rupture Soul"
+      ],
+      "attributes": {
+        "Communing": 3,
+        "Channeling Magic": 12,
+        "Spawning Power": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=qVGM_NAAf3o",
+        "name": "GW1 | Ritualist DWG Build — Tired of SoS?",
+        "size": 3,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=qVGM_NAAf3o",
+        "title": "GW1 | Ritualist DWG Build — Tired of SoS?",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-17",
+        "context": "Skillbar Template Codes • Casual Version (Draw Spirit) • Extra Energy Version • Cracked Armor (longer cast)",
+        "score": 1012
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OAWjAOiMJPL7lAx2bi54mMzKHA",
+      "code": "OAWjAOiMJPL7lAx2bi54mMzKHA",
+      "name": "GW1 | Ritualist DWG Build — Tired of SoS? — Destructive Was Glaive (2)",
+      "primary": "Ritualist",
+      "secondary": "Mesmer",
+      "skills": [
+        "Renewing Memories",
+        "Arcane Echo",
+        "Destructive Was Glaive",
+        "Ancestors' Rage",
+        "Destruction",
+        "Ghostly Haste",
+        "Spirit Siphon",
+        "Rupture Soul"
+      ],
+      "attributes": {
+        "Communing": 3,
+        "Channeling Magic": 12,
+        "Spawning Power": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=qVGM_NAAf3o",
+        "name": "GW1 | Ritualist DWG Build — Tired of SoS?",
+        "size": 3,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=qVGM_NAAf3o",
+        "title": "GW1 | Ritualist DWG Build — Tired of SoS?",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-17",
+        "context": "Skillbar Template Codes • Casual Version (Draw Spirit) • Extra Energy Version • Cracked Armor (longer cast)",
+        "score": 1012
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OAWjAOiMJPL7lAx2b64wcczKHA",
+      "code": "OAWjAOiMJPL7lAx2b64wcczKHA",
+      "name": "GW1 | Ritualist DWG Build — Tired of SoS? — Destructive Was Glaive (3)",
+      "primary": "Ritualist",
+      "secondary": "Mesmer",
+      "skills": [
+        "Renewing Memories",
+        "Arcane Echo",
+        "Destructive Was Glaive",
+        "Ancestors' Rage",
+        "Spirit Rift",
+        "Destruction",
+        "Ghostly Haste",
+        "Rupture Soul"
+      ],
+      "attributes": {
+        "Communing": 3,
+        "Channeling Magic": 12,
+        "Spawning Power": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=qVGM_NAAf3o",
+        "name": "GW1 | Ritualist DWG Build — Tired of SoS?",
+        "size": 3,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=qVGM_NAAf3o",
+        "title": "GW1 | Ritualist DWG Build — Tired of SoS?",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-17",
+        "context": "Skillbar Template Codes • Casual Version (Draw Spirit) • Extra Energy Version • Cracked Armor (longer cast)",
+        "score": 1012
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "Ogek8xpmqyaEm4BkOzdpqY33YozF",
+      "code": "Ogek8xpmqyaEm4BkOzdpqY33YozF",
+      "name": "GW1 | TotPK OS Eternal Shield Hunting (D/A Hard Mode 100a+ goal!) — Shadow Form",
+      "primary": "Dervish",
+      "secondary": "Assassin",
+      "skills": [
+        "Signet of Mystic Speed",
+        "Shroud of Distress",
+        "Shadow Form",
+        "Dwarven Stability",
+        "Drunken Master",
+        "Grenth's Aura",
+        "Crippling Victory",
+        "Reap Impurities"
+      ],
+      "attributes": {
+        "Shadow Arts": 12,
+        "Scythe Mastery": 6,
+        "Wind Prayers": 10,
+        "Mysticism": 6
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=JPsvWiy4x54",
+        "name": "GW1 | TotPK OS Eternal Shield Hunting (D/A Hard Mode 100a+ goal!)",
+        "size": 2,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=JPsvWiy4x54",
+        "title": "GW1 | TotPK OS Eternal Shield Hunting (D/A Hard Mode 100a+ goal!)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-14",
+        "context": "Build & Gear • • Weapons Scythe 20% ench, 15% ench, zealous • +5 Energy / 20% Enchanting weapon + Shield -2wE/phys (or High Energy set) • Runes & Insignias Windwalker's, Rune of Superior Vigor, +3 wind +1, +3 mystic, +1 scythe +2 energy. • Consumables Conset (Essence of Celerity, Grail of Might, Armor of Salvation), Pcons — or the daily cons Heroes' Trifecta + Empowering Feast. ~Alcohol for attack…",
+        "score": 2261
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OgcTc5+8Z6ASn5uU4ABC3B1IXEA",
+      "code": "OgcTc5+8Z6ASn5uU4ABC3B1IXEA",
+      "name": "GW1 | TotPK OS Eternal Shield Hunting (D/A Hard Mode 100a+ goal!) — Shadow Form (2)",
+      "primary": "Ranger",
+      "secondary": "Assassin",
+      "skills": [
+        "Shroud of Distress",
+        "Shadow Form",
+        "Dwarven Stability",
+        "Whirling Defense",
+        "Heart of Shadow",
+        "Death's Charge",
+        "Throw Dirt",
+        "Ebon Battle Standard of Honor"
+      ],
+      "attributes": {
+        "Expertise": 12,
+        "Dagger Mastery": 3,
+        "Shadow Arts": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=JPsvWiy4x54",
+        "name": "GW1 | TotPK OS Eternal Shield Hunting (D/A Hard Mode 100a+ goal!)",
+        "size": 2,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=JPsvWiy4x54",
+        "title": "GW1 | TotPK OS Eternal Shield Hunting (D/A Hard Mode 100a+ goal!)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-14",
+        "score": 2261
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OgcTc5+8Z6ASnZR8uU4IXEBC3BA",
+      "code": "OgcTc5+8Z6ASnZR8uU4IXEBC3BA",
+      "name": "GW1 | Underworld OS Eternal Shield Farm (R/A Hard Mode - 100a+ Hunt!) — Shadow Form",
+      "primary": "Ranger",
+      "secondary": "Assassin",
+      "skills": [
+        "Shroud of Distress",
+        "Shadow Form",
+        "Way of the Master",
+        "Dwarven Stability",
+        "Whirling Defense",
+        "Ebon Battle Standard of Honor",
+        "Heart of Shadow",
+        "Death's Charge"
+      ],
+      "attributes": {
+        "Expertise": 12,
+        "Dagger Mastery": 3,
+        "Shadow Arts": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Eye of the North"
+      ],
+      "team": {
+        "id": "https://www.youtube.com/watch?v=MgN9Xg4OMQM",
+        "name": "GW1 | Underworld OS Eternal Shield Farm (R/A Hard Mode - 100a+ Hunt!)",
+        "size": 2,
+        "kind": "set"
+      },
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=MgN9Xg4OMQM",
+        "title": "GW1 | Underworld OS Eternal Shield Farm (R/A Hard Mode - 100a+ Hunt!)",
+        "author": "MeteorJack",
+        "postedAt": "2026-12-12",
+        "context": "Build & Gear • (now with Way of the Master, for 3% extra crit) • Weapons +5 Energy / 20% Enchanting weapon + Shield -2wE/phys (or High Energy set) • Extra Weapons Scythe 20% ench, 15% ench, Vamp nr 1, Zealous nr 2 + customized / Lightning shield (Nowdays using Vamp scythe with Ebon to smack the Terrorwebs) • Runes & Insignias Blessed Insignias (+10 Armor while enchanted), Rune of Superior Vigor, +…",
+        "score": 4770
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OwYT043AZqBcjIjIHsLaZYX8FEA",
+      "code": "OwYT043AZqBcjIjIHsLaZYX8FEA",
+      "name": "My Favorite Monk Healer Build in Guild Wars",
+      "primary": "Monk",
+      "secondary": "Elementalist",
+      "skills": [
+        "Patient Spirit",
+        "Dwayna's Kiss",
+        "Orison of Healing",
+        "Seed of Life",
+        "Heaven's Delight",
+        "Glyph of Renewal",
+        "Ebon Vanguard Assassin Support",
+        "Selfless Spirit"
+      ],
+      "attributes": {
+        "Healing Prayers": 12,
+        "Protection Prayers": 3,
+        "Divine Favor": 12
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=QZuUvKCQz44",
+        "title": "My Favorite Monk Healer Build in Guild Wars",
+        "author": "Lain",
+        "postedAt": "2026-12-18",
+        "score": 2079
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "Owok4YQbquiUYt0lzl214WWkMoqI",
+      "code": "Owok4YQbquiUYt0lzl214WWkMoqI",
+      "name": "Scythe Skills with a Hammer?? On a Monk?! | Guild Wars Reforged",
+      "primary": "Monk",
+      "secondary": "Dervish",
+      "skills": [
+        "Judgment Strike",
+        "Pious Assault",
+        "Reap Impurities",
+        "Staggering Force",
+        "Zealous Renewal",
+        "Kirin's Wrath",
+        "Aura of Holy Might",
+        "Drunken Master"
+      ],
+      "attributes": {
+        "Smiting Prayers": 6,
+        "Divine Favor": 11,
+        "Scythe Mastery": 10,
+        "Earth Prayers": 8
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=CxnJ-xMun1I",
+        "title": "Scythe Skills with a Hammer?? On a Monk?! | Guild Wars Reforged",
+        "author": "Lain",
+        "postedAt": "2026-12-11",
+        "score": 3838
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OwJjghd74SdPHMNMIH3l1gvl4OA",
+      "code": "OwJjghd74SdPHMNMIH3l1gvl4OA",
+      "name": "The Ultimate Dagger Spam Build? Moebius Strike is INSANE! :GW1",
+      "primary": "Assassin",
+      "secondary": "Ranger",
+      "skills": [
+        "Golden Phoenix Strike",
+        "Death Blossom",
+        "Moebius Strike",
+        "Serpent's Quickness",
+        "Dwarven Stability",
+        "Critical Agility",
+        "Asuran Scan",
+        "Death's Charge"
+      ],
+      "attributes": {
+        "Wilderness Survival": 8,
+        "Dagger Mastery": 11,
+        "Critical Strikes": 11
+      },
+      "campaigns": [
+        "Prophecies",
+        "Factions",
+        "Nightfall",
+        "Eye of the North"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=LOnHun05dYQ",
+        "title": "The Ultimate Dagger Spam Build? Moebius Strike is INSANE! :GW1",
+        "author": "Lain",
+        "postedAt": "2026-12-16",
+        "score": 4570
+      },
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "OAahIy0vUyEOojzykwEzEAA",
+      "code": "OAahIy0vUyEOojzykwEzEAA",
+      "name": "Tired of Spirit Spamming? Try THIS Ritualist Build!",
+      "primary": "Ritualist",
+      "secondary": "Elementalist",
+      "skills": [
+        "Clamor of Souls",
+        "Channeled Strike",
+        "Intensity",
+        "Spirit Rift",
+        "Essence Strike",
+        "Cruel Was Daoshen",
+        "Spirit Siphon",
+        null
+      ],
+      "attributes": {
+        "Channeling Magic": 12
+      },
+      "campaigns": [
+        "Factions",
+        "Nightfall"
+      ],
+      "source": {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=cBrh4TTFGcY",
+        "title": "Tired of Spirit Spamming? Try THIS Ritualist Build!",
+        "author": "Lain",
+        "postedAt": "2026-12-15",
+        "score": 1933
+      },
+      "firstSeen": "2026-12-21"
+    },
     {
       "id": "OQkSE1JPda0yXRs8X3KjP5N",
       "code": "OQkSE1JPda0yXRs8X3KjP5N",
@@ -38,7 +584,7 @@
         "title": "Guild Wars Reforged - Hero Guide: Goren (Earthshaker)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-14",
-        "score": 58
+        "score": 179
       },
       "firstSeen": "2026-12-15"
     },
@@ -80,7 +626,7 @@
         "title": "Guild Wars Reforged - Hero Guide: Zhed Shadowhoof (Unsteady Ground)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-12",
-        "score": 276
+        "score": 315
       },
       "firstSeen": "2026-12-15"
     },
@@ -112,7 +658,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=9iKTsuVbokM",
         "name": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
-        "size": 7,
+        "size": 14,
         "kind": "set"
       },
       "source": {
@@ -122,7 +668,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-14",
         "context": "Healers Boon Monk (Dunkoro)",
-        "score": 93
+        "score": 283
       },
       "firstSeen": "2026-12-15"
     },
@@ -155,7 +701,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=9iKTsuVbokM",
         "name": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
-        "size": 7,
+        "size": 14,
         "kind": "set"
       },
       "source": {
@@ -164,7 +710,7 @@
         "title": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-14",
-        "score": 93
+        "score": 283
       },
       "firstSeen": "2026-12-15"
     },
@@ -196,7 +742,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=9iKTsuVbokM",
         "name": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
-        "size": 7,
+        "size": 14,
         "kind": "set"
       },
       "source": {
@@ -206,7 +752,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-14",
         "context": "Order Of Undeath MM (Olias)",
-        "score": 93
+        "score": 283
       },
       "firstSeen": "2026-12-15"
     },
@@ -238,7 +784,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=9iKTsuVbokM",
         "name": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
-        "size": 7,
+        "size": 14,
         "kind": "set"
       },
       "source": {
@@ -247,7 +793,7 @@
         "title": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-14",
-        "score": 93
+        "score": 283
       },
       "firstSeen": "2026-12-15"
     },
@@ -279,7 +825,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=9iKTsuVbokM",
         "name": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
-        "size": 7,
+        "size": 14,
         "kind": "set"
       },
       "source": {
@@ -289,7 +835,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-14",
         "context": "Thunderclap Elementalist x2 ( Pyro, Zhed)",
-        "score": 93
+        "score": 283
       },
       "firstSeen": "2026-12-15"
     },
@@ -322,7 +868,7 @@
       "team": {
         "id": "https://www.youtube.com/watch?v=9iKTsuVbokM",
         "name": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
-        "size": 7,
+        "size": 14,
         "kind": "set"
       },
       "source": {
@@ -332,7 +878,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-12-14",
         "context": "Earth Support Elementalist (Vekk)",
-        "score": 93
+        "score": 283
       },
       "firstSeen": "2026-12-15"
     },
@@ -413,7 +959,7 @@
         "author": "GamingRevenant",
         "postedAt": "2026-12-14",
         "context": "• Player [WoTF] • Olias [BiP] • Xandra [ST] • Sayha Arysa [SoS] • Master of Whispers [AFG] • Gwen [Panic]",
-        "score": 176
+        "score": 2807
       },
       "firstSeen": "2026-12-15"
     },
@@ -455,7 +1001,7 @@
         "author": "GamingRevenant",
         "postedAt": "2026-12-14",
         "context": "• Player [WoTF] • Olias [BiP] • Xandra [ST] • Sayha Arysa [SoS] • Master of Whispers [AFG] • Gwen [Panic]",
-        "score": 176
+        "score": 2807
       },
       "firstSeen": "2026-12-15"
     },
@@ -498,7 +1044,7 @@
         "author": "GamingRevenant",
         "postedAt": "2026-12-14",
         "context": "• Player [WoTF] • Olias [BiP] • Xandra [ST] • Sayha Arysa [SoS] • Master of Whispers [AFG] • Gwen [Panic]",
-        "score": 176
+        "score": 2807
       },
       "firstSeen": "2026-12-15"
     },
@@ -540,7 +1086,7 @@
         "author": "GamingRevenant",
         "postedAt": "2026-12-14",
         "context": "• Player [WoTF] • Olias [BiP] • Xandra [ST] • Sayha Arysa [SoS] • Master of Whispers [AFG] • Gwen [Panic]",
-        "score": 176
+        "score": 2807
       },
       "firstSeen": "2026-12-15"
     },
@@ -582,7 +1128,7 @@
         "author": "GamingRevenant",
         "postedAt": "2026-12-14",
         "context": "• Player [WoTF] • Olias [BiP] • Xandra [ST] • Sayha Arysa [SoS] • Master of Whispers [AFG] • Gwen [Panic]",
-        "score": 176
+        "score": 2807
       },
       "firstSeen": "2026-12-15"
     },
@@ -623,7 +1169,7 @@
         "author": "GamingRevenant",
         "postedAt": "2026-12-14",
         "context": "• Player [WoTF] • Olias [BiP] • Xandra [ST] • Sayha Arysa [SoS] • Master of Whispers [AFG] • Gwen [Panic]",
-        "score": 176
+        "score": 2807
       },
       "firstSeen": "2026-12-15"
     },
@@ -774,7 +1320,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -815,7 +1361,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -856,7 +1402,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -897,7 +1443,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -937,7 +1483,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -978,7 +1524,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -1019,7 +1565,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -1060,7 +1606,7 @@
         "author": "MagicalMike",
         "postedAt": "2026-12-14",
         "context": "Builds Dervish Paragon Warrior Ranger Monk Necromancer Mesmer Elementalist",
-        "score": 313
+        "score": 559
       },
       "firstSeen": "2026-12-15"
     },
@@ -1705,18 +2251,18 @@
       ],
       "team": {
         "id": "https://www.youtube.com/watch?v=n_1wB6XeSug",
-        "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
-        "size": 4,
+        "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales",
+        "size": 2,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
         "url": "https://www.youtube.com/watch?v=n_1wB6XeSug",
-        "title": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
+        "title": "The Forgotten Guild Wars Quest That Spawns 100+ Skales",
         "author": "Péter Kádár",
         "postedAt": "2026-12-06",
         "context": "-build player ranger hero1 ranger hero2",
-        "score": 9489
+        "score": 10122
       },
       "firstSeen": "2026-12-07"
     },
@@ -1748,18 +2294,18 @@
       ],
       "team": {
         "id": "https://www.youtube.com/watch?v=n_1wB6XeSug",
-        "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
-        "size": 4,
+        "name": "The Forgotten Guild Wars Quest That Spawns 100+ Skales",
+        "size": 2,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
         "url": "https://www.youtube.com/watch?v=n_1wB6XeSug",
-        "title": "The Forgotten Guild Wars Quest That Spawns 100+ Skales in 7 Mins",
+        "title": "The Forgotten Guild Wars Quest That Spawns 100+ Skales",
         "author": "Péter Kádár",
         "postedAt": "2026-12-06",
         "context": "-build player ranger hero1 ranger hero2",
-        "score": 9489
+        "score": 10122
       },
       "firstSeen": "2026-12-07"
     },
@@ -2756,7 +3302,7 @@
         "title": "Builds Explained - Mesmer/Assassin AP Spiker [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-11-22",
-        "score": 10329
+        "score": 10720
       },
       "firstSeen": "2026-11-23"
     },
@@ -2828,7 +3374,7 @@
         "title": "Builds Explained - Dervish/Necro Pious Renewal [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-11-15",
-        "score": 10906
+        "score": 11157
       },
       "firstSeen": "2026-11-16"
     },
@@ -2865,7 +3411,7 @@
         "title": "Double Dragon Mesmer the Tengar Nightbringer Special",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-11-15",
-        "score": 1958
+        "score": 1972
       },
       "firstSeen": "2026-11-16"
     },
@@ -2901,7 +3447,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-16",
         "context": "Build Template - Shattering Assault",
-        "score": 600
+        "score": 603
       },
       "firstSeen": "2026-11-16"
     },
@@ -2944,7 +3490,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
         "context": "Broadhead Caster Shutdown",
-        "score": 5038
+        "score": 5185
       },
       "firstSeen": "2026-11-16"
     },
@@ -2986,7 +3532,7 @@
         "title": "Guild Wars Reforged - The Ultimate Minion Master For Hard Mode? (Order Of Undeath/Raisu Palace)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
-        "score": 5038
+        "score": 5185
       },
       "firstSeen": "2026-11-16"
     },
@@ -3029,7 +3575,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
         "context": "Light Of Deliverance Healer/Prot (I am not sure why Dunkoro was set up this way)",
-        "score": 5038
+        "score": 5185
       },
       "firstSeen": "2026-11-16"
     },
@@ -3072,7 +3618,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
         "context": "Build Templates Order Of Undearth MM",
-        "score": 5038
+        "score": 5185
       },
       "firstSeen": "2026-11-16"
     },
@@ -3114,7 +3660,7 @@
         "title": "Guild Wars Reforged - The Ultimate Minion Master For Hard Mode? (Order Of Undeath/Raisu Palace)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
-        "score": 5038
+        "score": 5185
       },
       "firstSeen": "2026-11-16"
     },
@@ -4053,7 +4599,7 @@
         "title": "Builds Explained - Monk/Paragon Zealot's Fire Shout Spammer [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-11-01",
-        "score": 14546
+        "score": 14728
       },
       "firstSeen": "2026-11-02"
     },
@@ -4336,7 +4882,7 @@
         "title": "Guild Wars Reforged - Hero Guide: Olias (Spoil Victor)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-27",
-        "score": 1525
+        "score": 1552
       },
       "firstSeen": "2026-11-02"
     },
@@ -4378,7 +4924,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
         "context": "************************************************************************************************ Template Codes Double Dragon Nuker",
-        "score": 956
+        "score": 993
       },
       "firstSeen": "2026-11-02"
     },
@@ -4419,7 +4965,7 @@
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
         "context": "Healers Boon Monk *************************************************************************************************",
-        "score": 956
+        "score": 993
       },
       "firstSeen": "2026-11-02"
     },
@@ -4459,7 +5005,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 956
+        "score": 993
       },
       "firstSeen": "2026-11-02"
     },
@@ -4500,7 +5046,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 956
+        "score": 993
       },
       "firstSeen": "2026-11-02"
     },
@@ -4642,7 +5188,7 @@
         "title": "Guild Wars Reforged - Hero Guide: Devona (Dwarven Battle Stance)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-22",
-        "score": 1063
+        "score": 1104
       },
       "firstSeen": "2026-10-26"
     },
@@ -4707,19 +5253,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -4748,19 +5294,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -4789,19 +5335,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -4831,19 +5377,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -4873,19 +5419,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -4914,19 +5460,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -4956,19 +5502,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -4997,19 +5543,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -5039,19 +5585,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -5080,19 +5626,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "name": "Best Necro Greens Worth Farming [Guild Wars]",
-        "size": 20,
+        "id": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "name": "Best Warrior Greens Worth Farming [Guild Wars]",
+        "size": 10,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=HL01b7nN170",
-        "title": "Best Necro Greens Worth Farming [Guild Wars]",
+        "url": "https://www.youtube.com/watch?v=a4lbRlPr8Ps",
+        "title": "Best Warrior Greens Worth Farming [Guild Wars]",
         "author": "Péter Kádár",
-        "postedAt": "2026-12-13",
+        "postedAt": "2026-10-24",
         "context": "warrior monk ranger necromancer mesmer elementalist assassin ritualist paragon dervish",
-        "score": 4600
+        "score": 12856
       },
       "firstSeen": "2026-10-26"
     },
@@ -5290,7 +5836,7 @@
         "title": "Shove Assassin Dominates PvP",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-10-18",
-        "score": 4904
+        "score": 4999
       },
       "firstSeen": "2026-10-19"
     },
@@ -5829,7 +6375,7 @@
         "title": "Guild Wars Reforged - Build - SoS Ritualist",
         "author": "Sabre Wolf",
         "postedAt": "2026-10-08",
-        "score": 1431
+        "score": 1471
       },
       "firstSeen": "2026-10-12"
     },
@@ -6801,7 +7347,7 @@
         "title": "Guild Wars Reforged - Build - Wounding Strike Dervish",
         "author": "Sabre Wolf",
         "postedAt": "2026-10-01",
-        "score": 1073
+        "score": 1081
       },
       "firstSeen": "2026-10-05"
     },
@@ -7213,7 +7759,7 @@
         "title": "Builds Explained - Ele/Mes Over The Limit EVAS Spammer [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-09-21",
-        "score": 18570
+        "score": 18775
       },
       "firstSeen": "2026-09-28"
     },
@@ -7249,7 +7795,7 @@
         "title": "Builds Explained - Ritualist/Assassin Spirit's Strength Dagger Spammer [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-09-27",
-        "score": 16379
+        "score": 16495
       },
       "firstSeen": "2026-09-28"
     },
@@ -7649,7 +8195,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9813
+        "score": 9949
       },
       "firstSeen": "2026-09-18"
     },
@@ -7691,7 +8237,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9813
+        "score": 9949
       },
       "firstSeen": "2026-09-18"
     },
@@ -7732,7 +8278,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9813
+        "score": 9949
       },
       "firstSeen": "2026-09-18"
     },
@@ -7776,7 +8322,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9813
+        "score": 9949
       },
       "firstSeen": "2026-09-18"
     },
@@ -7821,7 +8367,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-13",
         "context": "-Builds necro warrior monk hero1 monk hero2 paragon hero",
-        "score": 9813
+        "score": 9949
       },
       "firstSeen": "2026-09-18"
     },
@@ -8241,7 +8787,7 @@
         "title": "A Chance Encounter Farm",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-05-10",
-        "score": 2920
+        "score": 2955
       },
       "firstSeen": "2026-09-18"
     },
@@ -8711,7 +9257,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
         "context": "ranger hero paragon hero warrior hero",
-        "score": 15041
+        "score": 15298
       },
       "firstSeen": "2026-09-18"
     },
@@ -8752,7 +9298,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
         "context": "ranger hero paragon hero warrior hero",
-        "score": 15041
+        "score": 15298
       },
       "firstSeen": "2026-09-18"
     },
@@ -8794,7 +9340,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -8836,7 +9382,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -8878,7 +9424,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -8921,7 +9467,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -8964,7 +9510,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -9006,7 +9552,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -9048,7 +9594,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -9090,7 +9636,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -9132,7 +9678,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -9174,7 +9720,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -9216,7 +9762,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-08-21",
         "context": "-Builds ritualist paragon monk warrior ranger necro mesmer ele dervish or assasson",
-        "score": 12106
+        "score": 12336
       },
       "firstSeen": "2026-09-18"
     },
@@ -9460,7 +10006,7 @@
         "title": "Backbreaker Warrior Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-05-31",
-        "score": 1042
+        "score": 1055
       },
       "firstSeen": "2026-09-18"
     },
@@ -9501,7 +10047,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-11",
         "context": "Hold shift + click on the hero skills you want to disable. ranger hero1 ranger hero2 ranger hero3 necro hero paragon hero",
-        "score": 7686
+        "score": 7793
       },
       "firstSeen": "2026-09-18"
     },
@@ -9542,7 +10088,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9583,7 +10129,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9624,7 +10170,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9665,7 +10211,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9706,7 +10252,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9747,7 +10293,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9788,7 +10334,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9829,7 +10375,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9870,7 +10416,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9911,7 +10457,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-07-26",
         "context": "Here you can the player builds. monk ranger necromancer mesmer elementalist paragon ritualist dervish warrior assassin",
-        "score": 13947
+        "score": 14066
       },
       "firstSeen": "2026-09-18"
     },
@@ -9991,7 +10537,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-07",
         "context": "-Builds brawling headbutt yeti smash",
-        "score": 6832
+        "score": 6917
       },
       "firstSeen": "2026-09-18"
     },
@@ -10035,7 +10581,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-07",
         "context": "-Builds brawling headbutt yeti smash",
-        "score": 6832
+        "score": 6917
       },
       "firstSeen": "2026-09-18"
     },
@@ -10071,7 +10617,7 @@
         "title": "Builds Explained - Dervish/Assassin Ebon Dust Aura [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-07-03",
-        "score": 11855
+        "score": 12040
       },
       "firstSeen": "2026-09-18"
     },
@@ -10106,7 +10652,7 @@
         "title": "Builds Explained - Necro/Any Order Of Undeath [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-06-28",
-        "score": 18968
+        "score": 19326
       },
       "firstSeen": "2026-09-18"
     },
@@ -10150,7 +10696,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-25",
         "context": "-Builds paragon mesmer hero ritualist hero (for brutal weapon)",
-        "score": 16544
+        "score": 16762
       },
       "firstSeen": "2026-09-18"
     },
@@ -10192,7 +10738,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-25",
         "context": "-Builds paragon mesmer hero ritualist hero (for brutal weapon)",
-        "score": 16544
+        "score": 16762
       },
       "firstSeen": "2026-09-18"
     },
@@ -10232,7 +10778,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-25",
         "context": "-Builds paragon mesmer hero ritualist hero (for brutal weapon)",
-        "score": 16544
+        "score": 16762
       },
       "firstSeen": "2026-09-18"
     },
@@ -10402,7 +10948,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-27",
         "context": "-Builds default build fun build",
-        "score": 17795
+        "score": 18009
       },
       "firstSeen": "2026-09-18"
     },
@@ -10445,7 +10991,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-27",
         "context": "-Builds default build fun build",
-        "score": 17795
+        "score": 18009
       },
       "firstSeen": "2026-09-18"
     },
@@ -11146,7 +11692,7 @@
         "title": "Don't Sleep on Paragons in PvP",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-08-23",
-        "score": 5791
+        "score": 5846
       },
       "firstSeen": "2026-09-18"
     },
@@ -11251,7 +11797,7 @@
         "title": "Dying and Winning: The Life and Times of a Squishy Assassin",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-09-06",
-        "score": 2053
+        "score": 2055
       },
       "firstSeen": "2026-09-18"
     },
@@ -12373,7 +12919,7 @@
         "title": "Farming Chitin Fragments Guild Wars Reforged",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-26",
-        "score": 556
+        "score": 558
       },
       "firstSeen": "2026-09-18"
     },
@@ -12408,7 +12954,7 @@
         "title": "Farming Glittering Dust",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-12",
-        "score": 1747
+        "score": 1758
       },
       "firstSeen": "2026-09-18"
     },
@@ -12538,7 +13084,7 @@
         "author": "Olga Knows Best 🎮",
         "postedAt": "2026-01-24",
         "context": "Original Build Template—[] Video Build Template - []",
-        "score": 1150
+        "score": 1160
       },
       "firstSeen": "2026-09-18"
     },
@@ -12580,7 +13126,7 @@
         "author": "Olga Knows Best 🎮",
         "postedAt": "2026-01-24",
         "context": "Original Build Template—[] Video Build Template - []",
-        "score": 1150
+        "score": 1160
       },
       "firstSeen": "2026-09-18"
     },
@@ -12687,7 +13233,7 @@
         "author": "Sabre Wolf",
         "postedAt": "2026-09-14",
         "context": "Build Code (Me/Mo version shown)",
-        "score": 793
+        "score": 803
       },
       "firstSeen": "2026-09-18"
     },
@@ -12730,7 +13276,7 @@
         "author": "Sabre Wolf",
         "postedAt": "2026-09-10",
         "context": "Monk/Ele Healer's Boon Build Code Monk/Ele Unyielding Aura Build Code",
-        "score": 3422
+        "score": 3456
       },
       "firstSeen": "2026-09-18"
     },
@@ -12773,7 +13319,7 @@
         "author": "Sabre Wolf",
         "postedAt": "2026-09-10",
         "context": "Monk/Ele Healer's Boon Build Code Monk/Ele Unyielding Aura Build Code",
-        "score": 3422
+        "score": 3456
       },
       "firstSeen": "2026-09-18"
     },
@@ -13290,18 +13836,19 @@
         "Nightfall"
       ],
       "team": {
-        "id": "https://www.youtube.com/watch?v=JMQshQloV0o",
-        "name": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
-        "size": 8,
+        "id": "https://www.youtube.com/watch?v=9iKTsuVbokM",
+        "name": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
+        "size": 14,
         "kind": "set"
       },
       "source": {
         "kind": "youtube",
-        "url": "https://www.youtube.com/watch?v=JMQshQloV0o",
-        "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
+        "url": "https://www.youtube.com/watch?v=9iKTsuVbokM",
+        "title": "Guild Wars Reforged - Will Ineptitude Get Us Through Gyala Hatchery HM?",
         "author": "TheCaffeineSage",
-        "postedAt": "2026-10-29",
-        "score": 956
+        "postedAt": "2026-12-14",
+        "context": "Soul Twisting Rit (Shion)",
+        "score": 283
       },
       "firstSeen": "2026-09-18"
     },
@@ -13384,7 +13931,7 @@
         "title": "Guild Wars Reforged - The Ultimate Minion Master For Hard Mode? (Order Of Undeath/Raisu Palace)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-11-11",
-        "score": 5038
+        "score": 5185
       },
       "firstSeen": "2026-09-18"
     },
@@ -13508,7 +14055,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 956
+        "score": 993
       },
       "firstSeen": "2026-09-18"
     },
@@ -13549,7 +14096,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 956
+        "score": 993
       },
       "firstSeen": "2026-09-18"
     },
@@ -13715,7 +14262,7 @@
         "title": "Guild Wars Reforged - Pogahn Passage Puts The Hard in Hard Mode! (Double Dragon)",
         "author": "TheCaffeineSage",
         "postedAt": "2026-10-29",
-        "score": 956
+        "score": 993
       },
       "firstSeen": "2026-09-18"
     },
@@ -18547,7 +19094,7 @@
         "title": "Monk Doa Torment Gemstone Farm [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-07-11",
-        "score": 7686
+        "score": 7793
       },
       "firstSeen": "2026-09-18"
     },
@@ -18805,7 +19352,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -18848,7 +19395,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -18890,7 +19437,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -18934,7 +19481,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -18977,7 +19524,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -19019,7 +19566,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -19063,7 +19610,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -19106,7 +19653,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -19151,7 +19698,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -19192,7 +19739,7 @@
         "author": "Péter Kádár",
         "postedAt": "2026-06-21",
         "context": "-Builds warrior ranger monk necromancer mesmer elementalist ritualist assassin paragon dervish",
-        "score": 12657
+        "score": 12835
       },
       "firstSeen": "2026-09-18"
     },
@@ -24869,7 +25416,7 @@
         "title": "Shield of Deflection Monk Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-05",
-        "score": 1073
+        "score": 1083
       },
       "firstSeen": "2026-09-18"
     },
@@ -24934,7 +25481,7 @@
         "title": "Signet of Suffering Necromancer Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-05-17",
-        "score": 1962
+        "score": 1975
       },
       "firstSeen": "2026-09-18"
     },
@@ -24969,7 +25516,7 @@
         "title": "Siphon Strength Assassin Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-04-26",
-        "score": 1376
+        "score": 1383
       },
       "firstSeen": "2026-09-18"
     },
@@ -26733,7 +27280,7 @@
         "title": "Unsteady Ground Elementalist Fort Aspenwood",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-07-19",
-        "score": 492
+        "score": 493
       },
       "firstSeen": "2026-09-18"
     },
@@ -26768,7 +27315,7 @@
         "title": "Vermin Farm (Scales + Shreader's Talons)",
         "author": "Guild Wars 1 in 2026",
         "postedAt": "2026-06-07",
-        "score": 2655
+        "score": 2676
       },
       "firstSeen": "2026-09-18"
     },
@@ -27135,7 +27682,7 @@
         "title": "War/Monk & Monk/War Solo Farm for Glacial Blades [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
-        "score": 15041
+        "score": 15298
       },
       "firstSeen": "2026-09-18"
     },
@@ -27177,7 +27724,7 @@
         "title": "War/Monk & Monk/War Solo Farm for Glacial Blades [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-08-20",
-        "score": 15041
+        "score": 15298
       },
       "firstSeen": "2026-09-18"
     },
@@ -27212,7 +27759,7 @@
         "title": "Water Djinn Solo Farm for Gold Scythes & Dust [Guild Wars]",
         "author": "Péter Kádár",
         "postedAt": "2026-09-15",
-        "score": 15149
+        "score": 15330
       },
       "firstSeen": "2026-09-18"
     },
